@@ -1,0 +1,50 @@
+ body {
+        font-family: Arial, sans-serif;
+    }
+
+    .resultado-link {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 15px;
+        border-bottom: 1px solid #eee;
+        text-decoration: none;
+        color: #222;
+        transition: background-color 0.3s ease;
+        cursor: pointer;
+        overflow: hidden;
+        position: relative;
+    }
+
+    .resultado-link:hover {
+        background-color: #f0f8ff;
+    }
+
+    .nome-produto {
+        font-weight: bold;
+        position: relative;
+        display: inline-block;
+        transition: transform 0.3s ease, color 0.3s ease;
+    }
+
+    .resultado-link:hover .nome-produto {
+        transform: translateY(-5px);
+        color: #007bff; 
+    }
+
+    .preco-produto {
+        color: #28a745;
+        font-weight: bold;
+        flex-shrink: 0;
+        transition: color 0.3s ease;
+    }
+
+    .resultado-link:hover .preco-produto {
+        color: #1e7e34;
+    }
+
+    .sem-resultados {
+        padding: 15px;
+        color: #777;
+        font-style: italic;
+    }

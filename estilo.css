@@ -1,0 +1,81 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+ body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(120deg, #e0e7ff 0%, #f4f4f4 100%);
+            min-height: 100vh;
+            margin: 0;
+        }
+        .login-container {
+            background: #fff;
+            max-width: 370px;
+            margin: 70px auto;
+            padding: 35px 30px 25px 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.10);
+            border-top: 4px solid #007bff;
+        }
+        .login-container h2 {
+            text-align: center;
+            margin-bottom: 28px;
+            color: #1a237e;
+            letter-spacing: 1px;
+        }
+        .login-container label {
+            display: block;
+            margin-bottom: 7px;
+            color: #333;
+            font-weight: 500;
+        }
+        .login-container input[type="email"],
+        .login-container input[type="password"] {
+            width: 100%;
+            padding: 10px 12px;
+            margin-bottom: 18px;
+            border: 1px solid #bdbdbd;
+            border-radius: 5px;
+            font-size: 16px;
+            background: #f8fafc;
+            transition: border 0.2s;
+        }
+        .login-container input[type="email"]:focus,
+        .login-container input[type="password"]:focus {
+            border-color: #007bff;
+            outline: none;
+            background: #fff;
+        }
+        .login-container button {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(90deg, #007bff 60%, #0056b3 100%);
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            font-size: 17px;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 2px 6px rgba(0,123,255,0.08);
+            transition: background 0.2s, box-shadow 0.2s;
+        }
+        .login-container button:hover {
+            background: linear-gradient(90deg, #0056b3 60%, #007bff 100%);
+            box-shadow: 0 4px 12px rgba(0,123,255,0.13);
+        }
+        .login-container p {
+            text-align: center;
+            margin-top: 22px;
+            color: #555;
+            font-size: 15px;
+        }
+        .login-container a {
+            color: #007bff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .login-container a:hover {
+            text-decoration: underline;
+        }
+
+
